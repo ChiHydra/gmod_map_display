@@ -1,0 +1,12 @@
+{
+    "title": "Map Display",
+    "type": "tool",
+    "tags": ["realism", "scenic"],
+    "ignore": [
+        "*.psd",
+        "*.vcproj",
+        "*.svn*",
+        "*.git*",
+        "*.gitignore"
+    ]
+}
